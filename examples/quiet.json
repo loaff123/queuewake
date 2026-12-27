@@ -1,0 +1,20 @@
+{
+  "base": 4,
+  "extra": 2,
+  "capacity": 12,
+  "initial": 0,
+  "minutes": 10,
+  "handle": 3,
+  "patience": 6,
+  "block": 2,
+  "forecasts": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ]
+}

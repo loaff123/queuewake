@@ -1,0 +1,240 @@
+{
+  "runsPerSetting": 30000,
+  "seed": [
+    608135816,
+    2242054355,
+    320440878,
+    57701188
+  ],
+  "pass": true,
+  "checks": [
+    {
+      "sample": "surge",
+      "policy": "best",
+      "start": 4,
+      "scenario": 0,
+      "metrics": {
+        "blocked": {
+          "predicted": 1.2676029574383898,
+          "mean": 1.2659333333333296,
+          "se": 0.012912069526560151,
+          "pass": true
+        },
+        "abandoned": {
+          "predicted": 15.394445251700063,
+          "mean": 15.43066666666661,
+          "se": 0.036114861747913896,
+          "pass": true
+        },
+        "endWaiting": {
+          "predicted": 0.02813295056415556,
+          "mean": 0.029799999999999972,
+          "se": 0.0013027363140956296,
+          "pass": true
+        },
+        "missed": {
+          "predicted": 16.690181159702608,
+          "mean": 16.72640000000004,
+          "se": 0.04213314276396215,
+          "pass": true
+        },
+        "overhang": {
+          "predicted": 1.4939523818694187,
+          "mean": 1.5129010298141756,
+          "se": 0.01111289952163779,
+          "pass": true
+        }
+      }
+    },
+    {
+      "sample": "surge",
+      "policy": "best",
+      "start": 4,
+      "scenario": 1,
+      "metrics": {
+        "blocked": {
+          "predicted": 1.354832069780194,
+          "mean": 1.3492333333333275,
+          "se": 0.01337100702106068,
+          "pass": true
+        },
+        "abandoned": {
+          "predicted": 16.19803319352343,
+          "mean": 16.230566666666583,
+          "se": 0.03652214223929978,
+          "pass": true
+        },
+        "endWaiting": {
+          "predicted": 0.07274908679240218,
+          "mean": 0.0714999999999998,
+          "se": 0.0020466118772811096,
+          "pass": true
+        },
+        "missed": {
+          "predicted": 17.625614350096026,
+          "mean": 17.651299999999924,
+          "se": 0.04309058872841287,
+          "pass": true
+        },
+        "overhang": {
+          "predicted": 2.3349028456671688,
+          "mean": 2.333035081013188,
+          "se": 0.01167359472728761,
+          "pass": true
+        }
+      }
+    },
+    {
+      "sample": "surge",
+      "policy": "peak",
+      "start": 3,
+      "scenario": 0,
+      "metrics": {
+        "blocked": {
+          "predicted": 1.3261112890485938,
+          "mean": 1.3361333333333378,
+          "se": 0.013406541667221451,
+          "pass": true
+        },
+        "abandoned": {
+          "predicted": 15.153473383937694,
+          "mean": 15.17526666666664,
+          "se": 0.03658995934862182,
+          "pass": true
+        },
+        "endWaiting": {
+          "predicted": 0.027887994405373283,
+          "mean": 0.026799999999999904,
+          "se": 0.0012231551565321645,
+          "pass": true
+        },
+        "missed": {
+          "predicted": 16.50747266739166,
+          "mean": 16.538200000000078,
+          "se": 0.042911633556632384,
+          "pass": true
+        },
+        "overhang": {
+          "predicted": 1.8922636633888577,
+          "mean": 1.9068834857939019,
+          "se": 0.011677086825996833,
+          "pass": true
+        }
+      }
+    },
+    {
+      "sample": "surge",
+      "policy": "peak",
+      "start": 3,
+      "scenario": 1,
+      "metrics": {
+        "blocked": {
+          "predicted": 1.3448226140181696,
+          "mean": 1.329600000000001,
+          "se": 0.01323245875107187,
+          "pass": true
+        },
+        "abandoned": {
+          "predicted": 17.473679699947706,
+          "mean": 17.42703333333332,
+          "se": 0.03642270467669475,
+          "pass": true
+        },
+        "endWaiting": {
+          "predicted": 0.07214259854974987,
+          "mean": 0.07373333333333265,
+          "se": 0.0020760622897167515,
+          "pass": true
+        },
+        "missed": {
+          "predicted": 18.890644912515626,
+          "mean": 18.830366666666585,
+          "se": 0.04296925421056442,
+          "pass": true
+        },
+        "overhang": {
+          "predicted": 2.6031919655924303,
+          "mean": 2.590594133138952,
+          "se": 0.011530371337418707,
+          "pass": true
+        }
+      }
+    },
+    {
+      "sample": "bank",
+      "policy": "best",
+      "start": 0,
+      "scenario": 0,
+      "metrics": {
+        "blocked": {
+          "predicted": 2.047283633055525,
+          "mean": 1.9997333333333343,
+          "se": 0.025133000614470255,
+          "pass": true
+        },
+        "abandoned": {
+          "predicted": 60.08082790923167,
+          "mean": 60.03713333333363,
+          "se": 0.12966359470611444,
+          "pass": true
+        },
+        "endWaiting": {
+          "predicted": 20.150149390261387,
+          "mean": 20.045166666666816,
+          "se": 0.04884259715482394,
+          "pass": true
+        },
+        "missed": {
+          "predicted": 82.27826093254859,
+          "mean": 82.0820333333335,
+          "se": 0.1597784333604213,
+          "pass": true
+        },
+        "overhang": {
+          "predicted": 0.19414967944291692,
+          "mean": 0.19501259445086425,
+          "se": 0.002144864881468766,
+          "pass": true
+        }
+      }
+    },
+    {
+      "sample": "bank",
+      "policy": "peak",
+      "start": 7,
+      "scenario": 0,
+      "metrics": {
+        "blocked": {
+          "predicted": 2.056253551457715,
+          "mean": 2.0603333333333254,
+          "se": 0.025799284330272683,
+          "pass": true
+        },
+        "abandoned": {
+          "predicted": 64.86667355292391,
+          "mean": 64.87550000000024,
+          "se": 0.12920666831516278,
+          "pass": true
+        },
+        "endWaiting": {
+          "predicted": 15.887299579812312,
+          "mean": 15.904999999999966,
+          "se": 0.04703475804662309,
+          "pass": true
+        },
+        "missed": {
+          "predicted": 82.81022668419394,
+          "mean": 82.84083333333294,
+          "se": 0.15848946178234455,
+          "pass": true
+        },
+        "overhang": {
+          "predicted": 0.7781526237508136,
+          "mean": 0.779798978145436,
+          "se": 0.0023632844846446935,
+          "pass": true
+        }
+      }
+    }
+  ]
+}

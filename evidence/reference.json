@@ -1,0 +1,1 @@
+{"seed": 193817, "inputs": 55, "starts": 176, "comparisons": 357, "ties": 1, "tolerance": 1e-07, "maxAbsError": {"start": 0.0, "blocked": 5e-13, "abandoned": 1e-12, "waitMinutes": 9e-12, "overhang": 5e-13, "endWaiting": 3e-13, "missed": 2e-12, "flow": 2e-12, "regret": 1e-12, "decision": 0.0}}

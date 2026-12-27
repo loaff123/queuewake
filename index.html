@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; style-src 'self' 'unsafe-inline'">
+<title>QueueWake · Relief planner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<header><div class="wrap">
+  <strong><svg width="36" height="30" viewBox="0 0 36 30" aria-hidden="true"><path d="M2 19h6L13 4l8 22 5-15 4 8h5" stroke="#e2fa85" stroke-width="4" stroke-linejoin="round" fill="none"/></svg>QueueWake</strong>
+  <span id="tag"></span><button id="language"></button>
+</div></header>
+<main class="wrap">
+  <div class="toolbar"><h1 id="title"></h1><select id="sample"></select><button id="edit"></button></div>
+  <section id="editor" hidden>
+    <form id="config">
+      <div id="params"></div>
+      <label id="forecastLabel" for="inputs"></label>
+      <textarea id="inputs" rows="4" required maxlength="2500"></textarea>
+      <label id="holdLabel" for="hold"></label><input type="text" id="hold" maxlength="900">
+      <p id="hint"></p>
+      <div class="actions"><button id="apply" class="primary"></button><button type="button" id="cancel"></button><label id="upload" for="file"></label><input type="file" id="file" accept=".json"></div>
+      <p role="alert" id="invalid"></p>
+    </form>
+  </section>
+  <div id="workspace">
+    <p id="origin"></p>
+    <div id="summary" aria-live="polite"></div>
+    <section id="challenge" hidden></section>
+    <div class="grid">
+      <section class="chart">
+        <div class="split"><h2 id="shape"></h2><select id="scenario"></select></div>
+        <div id="legend"></div>
+        <div id="scroll"><div id="graph"></div></div>
+        <p id="instruction"></p>
+        <div id="point" aria-live="polite"></div>
+      </section>
+      <section class="choices"><h2 id="subtitle"></h2><p id="relative"></p><div id="rows"></div></section>
+      <section class="details"><div class="split"><h2 id="ledger"></h2><button id="return"></button></div>
+        <div id="stats" aria-live="polite"></div><div id="explain"></div>
+      </section>
+    </div>
+    <section class="methods"><h2 id="model"></h2><div id="notes"></div><div id="downloads" class="actions"></div></section>
+  </div>
+  <p id="status" role="status"></p>
+</main>
+<footer class="wrap" id="foot"></footer>
+<script type="module" src="./app.mjs"></script>
+</html>
