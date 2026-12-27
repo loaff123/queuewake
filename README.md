@@ -1,6 +1,6 @@
 # QueueWake
 
-[简体中文](#简体中文)
+[Open QueueWake](https://loaff123.github.io/queuewake/) · [简体中文](#简体中文)
 
 Two extra agents are available for twenty minutes. Should they log on at the busiest
 point or wait for a second possible surge? In the example the busiest block begins at
